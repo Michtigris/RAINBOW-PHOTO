@@ -1,0 +1,206 @@
+#intro h1 span:nth-of-type(1) {
+    color: #666eff;
+}
+
+#intro h1 span:nth-of-type(2) {
+    color: #52e28c;
+}
+
+#intro h1 span:nth-of-type(3) {
+    color: #f9ff7b;
+}
+
+#intro h1 span:nth-of-type(4) {
+    color: #ffbf4d;
+}
+
+#intro h1 span:nth-of-type(5) {
+    color: #ff5050;
+}
+
+#intro h1 {
+    color: #ffffff;
+    text-shadow: 5px 5px 20px rgba(0, 0, 0, 0.8);
+}
+
+#intro p {
+    font-size: 20px;
+    text-shadow: 5px 5px 20px rgba(0, 0, 0, 0.8);
+}
+
+body {
+    background: url("../images/urban.jpg") center center no-repeat #000 fixed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#team {
+    background-color: black;
+}
+
+#team h2,
+h3,
+p {
+    color: #ffffff;
+}
+
+#team figure {
+    background-color: #bc3eff;
+}
+
+#team div:hover img {
+
+    mix-blend-mode: luminosity;
+
+}
+
+header {
+    transition: 2.1s;
+}
+
+header:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+    transition: 2.5s;
+}
+
+header nav a {
+    color: #ffffff;
+}
+
+#portraits .wrapper {
+    background-color: #ffffff;
+}
+
+#portraits .wrapper p {
+    color: #000000;
+}
+
+#portraits .wrapper h2 {
+    color: #000000;
+}
+
+#portraits .wrapper a {
+    font-size: 10px;
+    font-weight: bold;
+    border: 2px solid #000000;
+    padding: 10px;
+    text-decoration: none;
+    top: 315px;
+    position: absolute;
+}
+
+#portraits .wrapper a:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#portraits .img-wrapper {
+    background: url("../images/portrait.jpg") left no-repeat #000000 fixed;
+}
+
+#outdoor .wrapper {
+    background-color: #000000;
+}
+
+#outdoor .wrapper p,
+h2 {
+    color: #ffffff
+}
+
+#outdoor .wrapper a {
+    font-size: 10px;
+    font-weight: bold;
+    border: 2px solid #ffffff;
+    padding: 10px;
+    text-decoration: none;
+    top: 255px;
+    position: absolute;
+}
+
+#outdoor .wrapper a:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#outdoor .img-wrapper {
+    background: url("../images/outdoor.jpg") left no-repeat #ffffff fixed;
+}
+
+#contact .wrapper {
+    background-color: #ffffff;
+}
+
+#contact .wrapper p,
+h2 {
+    color: #000000;
+}
+
+#contact .wrapper label {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: block;
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+}
+
+#contact .field {
+    width: 100%;
+    display: block;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    background: transparent;
+    padding: 12px 0;
+    font-family: inherit;
+    font-size: 14px;
+    resize: none;
+    transition: all 300ms ease-in-out;
+    outline: none;
+}
+
+#contact .field:hover {
+    background-color: rgb(0, 0, 0, 0.03);
+}
+
+#contact .field:focus {
+    border-bottom: 2px solid #bc3eff;
+}
+
+
+#contact .button-white {
+    font-size: 10px;
+    font-weight: bold;
+    border: 2px solid #000000;
+    padding: 10px;
+    text-decoration: none;
+    top: 700px;
+    position: absolute;
+}
+
+#contact .button-white:hover {
+    background-color: #bc3eff;
+    transform: translateY(-2px);
+    border: 2px solid #bc3eff;
+    color: #ffffff;
+}
+
+#contact #rgpd:hover {
+    border: 2px solid #bc3eff;
+    background-color: #bb3eff1a;
+
+}
+
+#contact #rgpd:checked {
+    background: url("../images/") ;
+    border-color: rgba(188, 62, 255, 1);
+
+}
+#contact .img-wrapper {
+    background: url("../images/contact.jpg") left no-repeat #000000 fixed;
+}
+
+
+footer {
+    background-color: #bc3eff;
+    text-align: center;
+    padding: 20px;
+}

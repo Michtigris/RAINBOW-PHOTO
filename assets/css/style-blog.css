@@ -1,0 +1,147 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url(../images/urban.jpg) center/cover no-repeat fixed;
+}
+
+header {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    padding: 20px;
+    box-shadow: 0 -3px 0.5em 0.5em #f4fa7a;
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 20px;
+    padding-left: 15px;
+    width: fit-content;
+    border-radius: 10px;
+    box-shadow: #56e28e 8px 3px 15px 2px ;
+    left: 30px;
+    top: 120px;
+    position: fixed;
+}
+nav ul li {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 7px;
+    padding-right: 61.5px;
+    list-style: none;
+}
+
+nav ul li:hover {
+    background-color: #bc3eff;
+    color: #ffffff;
+}
+
+.container {
+    margin-top: 80px;
+}
+
+.auteur {
+    position: fixed;
+    top: 120px;
+    right: 50px;
+    padding-right: 154.5px;
+}
+
+h1 span::first-letter{
+    font-size: 41.5px;
+    text-transform: uppercase;
+    color: #bc3eff;
+    text-shadow:
+    0 -1px 0 currentColor,
+    0  1px 0 currentColor,
+}
+
+footer {
+    position: fixed;
+    background-color: #bc3eff;
+    padding: 20px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 14px;
+    right: 0;
+    left: 0;
+    bottom: 0;
+}
+
+footer::before {
+    content: "";
+    left: 50px;
+    bottom: 12.5px;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    background: white url("../images/rocket.svg") center/contain no-repeat;
+    z-index: 10; 
+    border-radius: 50%;   
+}
+
+footer::after {
+    content: "";
+    right: 50px;
+    bottom: 12.5px;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    background: white url("../images/computer.svg") center/70% no-repeat;
+    z-index: 10; 
+    border-radius: 50%;   
+}
+article p::first-letter{
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #ff5050;
+}
+article p{
+    margin-top: -10px;
+    background-color: white;
+}
+
+article p:nth-of-type(2){
+    background-color: #bc3eff;
+    color: #ffffff;
+    margin-left: +10px;
+    padding-left: 10px;
+    box-shadow: -10px 0 0 0 #f9ff7b;
+    margin-top: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+article p:nth-of-type(odd):hover{
+    background-color: #666eff;
+    color: #ffffff;
+}
+
+article p:hover{
+    background-color: #ffbf4d;
+    color: #000000;
+}
+
+button {
+    padding: 12px 30px;
+    background-color: #bc3eff;
+    border-radius: 20px;
+    border: none;
+    color: #ffffff;
+    font-size: 1em;
+    transition: 0.2s;
+}
+
+button:hover{
+    background-color: #52e28c;
+    transition: 0.3s;
+}
+
+.publicite{
+    display: none;
+}
